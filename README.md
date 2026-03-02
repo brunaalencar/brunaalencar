@@ -1,6 +1,6 @@
-## 👋 Olá, me chamo Bruna e tenho 20 anos.
+## 👋 Olá, me chamo Bruna.
 - 💻 Sou uma desenvolvedora em evolução.
-- 🌱 Estou estudando React, TypeScript e JavaScript.
+- 🌱 Estou estudando React, TypeScript, JavaScript e Python.
 - 🎓 Cursando análise e desenvolvimento de sistemas na UNIFOR.
 
 
