@@ -1,7 +1,4 @@
 ## 👋 Olá, me chamo Bruna.
-- 💻 Sou uma desenvolvedora em evolução.
-- 🌱 Estou estudando React, TypeScript, JavaScript e Python.
-- 🎓 Cursando análise e desenvolvimento de sistemas na UNIFOR.
 
 
 
